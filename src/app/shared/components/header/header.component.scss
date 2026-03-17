@@ -1,0 +1,50 @@
+:host {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+  backdrop-filter: blur(10px);
+  background-color: rgba(0, 0, 0, 0.2);
+
+  &__inner {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 1440px;
+  }
+}
+
+.example-flex-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  button {
+    background-color: rgba(255, 255, 255, 0.2);
+    transition: all 0.2s ease-in-out;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    &:active {
+      background-color: rgba(255, 255, 255, 0.6);
+    }
+  }
+}
+
+.active-link {
+  background-color: var(--mat-fab-container-color, #6200ee) !important;
+  color: white !important;
+}

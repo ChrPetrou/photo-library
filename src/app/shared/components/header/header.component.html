@@ -1,0 +1,29 @@
+<div class="header-container">
+  <div class="header-container__inner">
+    <section>
+      <div class="example-flex-container">
+        <a
+          matFab
+          extended
+          routerLink="/"
+          routerLinkActive="active-link"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <mat-icon>photo</mat-icon>
+          Photos
+        </a>
+
+        <a
+          matFab
+          extended
+          routerLink="/favorites"
+          routerLinkActive="active-link"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <mat-icon>favorite</mat-icon>
+          Favorites
+        </a>
+      </div>
+    </section>
+  </div>
+</div>

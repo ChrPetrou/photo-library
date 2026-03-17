@@ -1,0 +1,18 @@
+<div class="main">
+  <div class="photo-container">
+    @if (isLoading()) {
+      <app-skeleton />
+    } @else if (photo()) {
+      <img [src]="photo()?.download_url" [alt]="photo()?.id" class="photo" />
+    }
+  </div>
+  @if (isLoading()) {
+    <div class="button-skeleton">
+      <app-skeleton />
+    </div>
+  } @else {
+    <button matButton="elevated" (click)="toggleFavorite()">
+      {{ isFavorite() ? "Remove from favorites" : "Add to favorites" }}
+    </button>
+  }
+</div>

@@ -1,0 +1,7 @@
+<div class="main">
+  @for (favorite of favorites(); track favorite.id) {
+    <div class="photo-container">
+      <app-card [photo]="favorite"></app-card>
+    </div>
+  }
+</div>

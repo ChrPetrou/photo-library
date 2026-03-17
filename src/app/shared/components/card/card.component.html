@@ -1,0 +1,16 @@
+<mat-card
+  class="card"
+  [style.background-image]="'url(' + photo?.download_url + ')'"
+  (click)="onCardClick()"
+>
+  <mat-card-header class="card-header">
+    <mat-icon
+      (mouseenter)="heartHovered.set(true)"
+      (mouseleave)="heartHovered.set(false)"
+      (click)="onFavoriteClick($event)"
+      >{{
+        heartHovered() || isFavorite() ? "favorite" : "favorite_border"
+      }}</mat-icon
+    >
+  </mat-card-header>
+</mat-card>
