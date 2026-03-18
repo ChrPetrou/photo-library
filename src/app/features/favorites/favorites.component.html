@@ -1,7 +1,16 @@
-<div class="main">
-  @for (favorite of favorites(); track favorite.id) {
-    <div class="photo-container">
-      <app-card [photo]="favorite"></app-card>
+<div class="favorites-container">
+  @if (favorites().length === 0) {
+    <h3 class="empty-message">
+      No favorites yet. Click the heart icon on a photo to add it to your
+      favorites!
+    </h3>
+  } @else {
+    <div class="main">
+      @for (favorite of favorites(); track favorite.id) {
+        <div class="photo-container">
+          <app-card [photo]="favorite"></app-card>
+        </div>
+      }
     </div>
   }
 </div>
