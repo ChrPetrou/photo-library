@@ -27,6 +27,6 @@ export class CardComponent {
 
   onFavoriteClick(event: MouseEvent): void {
     event.stopPropagation();
-    this.favoritesService.toggleFavorite(this.photo!).pipe().subscribe();
+    this.favoritesService.toggleFavorite(this.photo!).subscribe({});
   }
 }

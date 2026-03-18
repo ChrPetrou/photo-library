@@ -15,13 +15,13 @@ export class PhotoService {
     return 200 + Math.floor(Math.random() * 100);
   }
 
-  getPhotos({
+  getPhotos = ({
     page,
     pageSize = 20,
   }: {
     page: number;
     pageSize?: number;
-  }): Observable<Photo[]> {
+  }): Observable<Photo[]> => {
     if (this.cache.has(page)) {
       return of(this.cache.get(page)!);
     }
@@ -32,11 +32,11 @@ export class PhotoService {
         delay(this.randomDelay),
         tap({ next: (data) => this.cache.set(page, data) }),
       );
-  }
+  };
 
-  getPhotoById(id: string): Observable<Photo> {
+  getPhotoById = (id: string): Observable<Photo> => {
     return this.http
       .get<Photo>(`${this.baseURL}/id/${id}/info`)
       .pipe(delay(this.randomDelay));
-  }
+  };
 }

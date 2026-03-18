@@ -10,5 +10,5 @@ import { CardComponent } from '../../shared/components/card/card.component';
 })
 export class FavoritesComponent {
   private favoritesService = inject(FavoritesService);
-  favorites = computed(() => this.favoritesService.favorites());
+  favorites = computed(() => this.favoritesService.getFavorites());
 }
